@@ -1,0 +1,14 @@
+{
+    "name": "anime-figures-api",
+    "version": "1.0.0",
+    "description": "API REST para gestionar figuras de anime y carritos de compra",
+    "main": "server.js",
+    "type": "module",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node --watch server.js"
+    },
+    "dependencies": {
+        "express": "^5.2.1"
+    }
+}

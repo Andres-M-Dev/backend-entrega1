@@ -1,0 +1,67 @@
+[
+  {
+    "id": "prod_101",
+    "title": "Figura Goku Ultra Instinto - Dragon Ball Super",
+    "description": "Figura de colección de Goku en su forma Ultra Instinto, escala 1/6.",
+    "code": "DBZ-GKU-001",
+    "price": 89.99,
+    "status": true,
+    "stock": 15,
+    "category": "Dragon Ball",
+    "thumbnails": [
+      "https://e.com/images/goku-ultra-instinct-front.jpg"
+    ]
+  },
+  {
+    "id": "prod_102",
+    "title": "Figura Naruto Modo Sabio - Naruto Shippuden",
+    "description": "Figura articulada de Naruto en Modo Sabio, escala 1/8.",
+    "code": "NRT-NSM-002",
+    "price": 74.99,
+    "status": true,
+    "stock": 20,
+    "category": "Naruto",
+    "thumbnails": [
+      "https://e.com/images/naruto-sage-mode-front.jpg"
+    ]
+  },
+  {
+    "id": "prod_103",
+    "title": "Figura Levi Ackerman - Attack on Titan",
+    "description": "Figura de Levi Ackerman en posición de combate con los equipos de maniobras tridimensionales, escala 1/7.",
+    "code": "AOT-LEV-003",
+    "price": 99.99,
+    "status": true,
+    "stock": 8,
+    "category": "Attack on Titan",
+    "thumbnails": [
+      "https://e.com/images/levi-combat-front.jpg"
+    ]
+  },
+  {
+    "id": "prod_104",
+    "title": "Figura Tanjiro Kamado con Nezuko - Demon Slayer",
+    "description": "Set de figuras de Tanjiro cargando a Nezuko en su caja de madera, escala 1/8.",
+    "code": "DS-TNJ-004",
+    "price": 119.99,
+    "status": true,
+    "stock": 12,
+    "category": "Demon Slayer",
+    "thumbnails": [
+      "https://e.com/images/tanjiro-nezuko-front.jpg"
+    ]
+  },
+  {
+    "id": "prod_105",
+    "title": "Figura Luffy Gear 5 - One Piece",
+    "description": "Figura de Monkey D. Luffy en su transformación Gear 5, escala 1/6.",
+    "code": "OP-LUF-005",
+    "price": 149.99,
+    "status": true,
+    "stock": 5,
+    "category": "One Piece",
+    "thumbnails": [
+      "https://e.com/images/luffy-gear5-front.jpg"
+    ]
+  }
+]
